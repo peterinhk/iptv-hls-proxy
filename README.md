@@ -46,6 +46,10 @@ npm test             # 61 tests, no network needed
 ### Docker
 
 ```bash
+# ready-made image (amd64), rebuilt on every update of main; also tagged with the commit
+docker run --rm -p 7000:7000 ghcr.io/peterinhk/iptv-hls-proxy:latest
+
+# or build it yourself
 docker build -t ppv-iptv .
 docker run --rm -p 7000:7000 ppv-iptv
 
